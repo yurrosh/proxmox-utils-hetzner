@@ -50,3 +50,5 @@ start_after_clone = true
 # public_ip = "65.109.64.200"         # Hetzner additional IP (no /32 needed)
 # public_gw = "65.109.64.129"         # Usually auto-detected; set if different
 # mac = "00:50:56:12:AB:CD"           # Hetzner virtual MAC for this IP
+# ipv6 = "2a01:4f9:5a:54a0:1::201"   # From host's /80 subnet (::VMID is handy)
+# ipv6_gw = "fe80::1"                 # Hetzner default IPv6 gateway (almost always this)
